@@ -26,20 +26,21 @@
 ```bash
 python3 fetch_streams.py @원하는채널핸들
 ```
-실행이 끝나면 `index.html` 안의 아카이브 목록이 해당 채널의 최신 라이브 목록으로 자동 교체됩니다!
+실행이 끝나면 `index.html` 안의 `ARCHIVES` 목록이 해당 채널의 최신 라이브 목록으로 자동 교체됩니다!
 
 #### 방법 B. AI에게 맡기기 (코드를 몰라도 OK)
 `index.html` 파일을 열어서 사용하시는 AI에게 아래처럼 부탁해 보세요.
-> "이 HTML 코드에서 제목, 소개 문구, 오시색(`--oshi`, `--oshi-deep`), 그리고 `ARCHIVES` 목록을 내가 원하는 유튜브 채널로 바꿔 줘!"
+> "이 HTML 코드에서 제목, 소개 문구, 오시색(`--oshi`, `--oshi-deep`, `--oshi-soft`), 그리고 `ARCHIVES` 목록을 내가 원하는 유튜브 채널로 바꿔 줘!"
 
 ---
 
 ### 3단계: 제목 · 소개 · 오시색 바꾸기
-`index.html` 파일 위쪽에서 아래 부분만 내 최애에 맞게 고치면 됩니다.
+`index.html` 파일에서 아래 부분만 내 최애에 맞게 고치면 됩니다.
 
-- **제목 & 소개** (`<title>`, `<h1>`, `.tagline`, `og:title`, `og:description`)
-- **오시색** (`:root` 안의 `--oshi`, `--oshi-deep` 색상 코드)
-- **카테고리 필터** (필요하면 `노래 · 히키가타리`, `잡담` 키워드 수정)
+- **제목 & 소개** (`<title>`, `<h1>`, `.sub`, `#count-info`, `og:title`, `og:description`)
+  - `#count-info` 줄(최애 이름 + 총 개수)은 페이지가 뜰 때 JS의 `updateCount()`가 `"이름 · N개 아카이브 중 랜덤"`으로 다시 씁니다. 그래서 HTML의 이 줄과 `updateCount()` 안에 적힌 이름을 함께 바꿔 주세요. 개수는 고른 필터에 맞춰 자동으로 계산됩니다.
+- **오시색** (`:root` 안의 `--oshi`, `--oshi-deep`, `--oshi-soft` 색상 코드)
+- **카테고리 필터** (필요하면 JS 안의 노래 판별 정규식 `/歌|弾き語り|歌枠|カラオケ|sing/i`와 잡담 판별 정규식 `/雑談|朝活|お話し/i`에 한국어/영어 키워드를 추가)
 
 ---
 
@@ -49,4 +50,4 @@ python3 fetch_streams.py @원하는채널핸들
 3. Branch를 **`main`** / **`/ (root)`** 로 선택한 뒤 **`Save`** 클릭
 4. 1~2분 뒤 상단에 `https://내아이디.github.io/저장소이름/` 주소가 생성됩니다!
 
-> 💡 트위터(X) 등에 공유할 때 뜨는 미리보기 썸네일을 바꾸고 싶다면 `preview.png` 파일(1200×630 권장)을 원하는 이미지로 교체해 주세요.
+> 💡 트위터(X) 등에 공유할 때 뜨는 미리보기 썸네일을 바꾸고 싶다면 `preview.png` 파일(1200×630 권장)을 교체한 뒤, `index.html` 안의 `og:image`, `twitter:image`, `og:url` 주소도 내 GitHub Pages 주소로 맞춰 주세요.
