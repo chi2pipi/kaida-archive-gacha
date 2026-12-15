@@ -3,6 +3,11 @@
 유튜브 채널의 라이브 아카이브 중 하나를 랜덤으로 뽑아 바로 이동할 수 있는 정적 웹페이지입니다.  
 서버 없이 **GitHub Pages**만으로 무료 배포되며, 다른 최애/채널 버전으로도 자유롭게 바꿔 쓰실 수 있습니다!
 
+> ⚠️ **이용 및 재배포 안내 (출처 표기 필수)**  
+> 이 템플릿을 복사(Fork)하거나 다른 채널 버전으로 수정·재배포하실 때는 **원본 출처**를 반드시 남겨 주세요.  
+> - 원본 저장소: https://github.com/chi2pipi/kaida-archive-gacha  
+> - 원작자: 치즈캐 (`@CGIheesecake_`)
+
 ---
 
 ## ✨ 주요 기능
@@ -51,3 +56,9 @@ python3 fetch_streams.py @원하는채널핸들
 4. 1~2분 뒤 상단에 `https://내아이디.github.io/저장소이름/` 주소가 생성됩니다!
 
 > 💡 트위터(X) 등에 공유할 때 뜨는 미리보기 썸네일을 바꾸고 싶다면 `preview.png` 파일(1200×630 권장)을 교체한 뒤, `index.html` 안의 `og:image`, `twitter:image`, `og:url` 주소도 내 GitHub Pages 주소로 맞춰 주세요.
+
+---
+
+## 📜 출처 표기 규칙
+- 다른 최애 버전으로 제작·공유하실 때 사이트 하단 또는 배포 글(트윗 등)에 **원본 출처(`https://github.com/chi2pipi/kaida-archive-gacha` / `@CGIheesecake_`)** 를 꼭 함께 적어 주세요.
+- 상업적 이용 및 출처를 지운 무단 도용은 금지합니다.
